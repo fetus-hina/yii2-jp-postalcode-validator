@@ -30,11 +30,11 @@
         "ext-mbstring": "*",
         "ext-zip": "*",
         "dealerdirect/phpcodesniffer-composer-installer": "^1.2.1",
-        "ergebnis/composer-normalize": "^2.57.0",
+        "ergebnis/composer-normalize": "^2.59.0",
         "jp3cki/coding-standard": "^2.0.0",
-        "mspirkov/yii2-phpstan": "^0.17.0",
-        "php-curl-class/php-curl-class": "^13.0.2",
-        "phpunit/phpunit": "^12.5.44",
+        "mspirkov/yii2-phpstan": "^0.21.0",
+        "php-curl-class/php-curl-class": "^13.1.0",
+        "phpunit/phpunit": "^12.5.45",
         "squizlabs/php_codesniffer": "^4.0.4"
     },
     "repositories": [
