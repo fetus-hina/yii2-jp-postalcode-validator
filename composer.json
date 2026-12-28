@@ -23,7 +23,7 @@
         "ext-pcre": "*",
         "ext-zlib": "*",
         "symfony/polyfill-php84": "^1.43.0",
-        "yiisoft/yii2": "~2.0.55"
+        "yiisoft/yii2": "~2.0.56"
     },
     "require-dev": {
         "ext-curl": "*",
@@ -33,8 +33,8 @@
         "ergebnis/composer-normalize": "^2.59.0",
         "jp3cki/coding-standard": "^2.0.0",
         "mspirkov/yii2-phpstan": "^1.0",
-        "php-curl-class/php-curl-class": "^13.1.0",
-        "phpunit/phpunit": "^12.5.45",
+        "php-curl-class/php-curl-class": "^13.1.2",
+        "phpunit/phpunit": "^12.5.51",
         "squizlabs/php_codesniffer": "^4.0.4"
     },
     "repositories": [
